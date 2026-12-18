@@ -1,0 +1,12 @@
+.build/
+LilBuddy.app/
+.swiftpm/
+*.xcodeproj
+dist/
+.DS_Store
+.claude/
+.env
+# Internal notes (not published)
+BRIEFING.md
+CLAUDE.md
+internal/
