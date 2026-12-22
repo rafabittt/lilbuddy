@@ -46,6 +46,16 @@ final class MascotView: NSView {
     private var pauseLeft: Double = 0
     private var lastTick: CFTimeInterval = 0
     private var timer: Timer?
+    private var isRunning = false
+
+    /// "Reduzir movimento" ligado nos Ajustes do Sistema: o bichinho fica parado, sem timer.
+    var isStill = false {
+        didSet {
+            guard oldValue != isStill else { return }
+            updateTimer()
+            needsDisplay = true
+        }
+    }
 
     override var isFlipped: Bool { true }
     override var isOpaque: Bool { false }
@@ -60,6 +70,16 @@ final class MascotView: NSView {
     }
 
     func start() {
+        isRunning = true
+        updateTimer()
+    }
+
+    private func updateTimer() {
+        guard isRunning, !isStill else {
+            timer?.invalidate()
+            timer = nil
+            return
+        }
         guard timer == nil else { return }
         lastTick = CACurrentMediaTime()
         let t = Timer(timeInterval: 1.0 / 20.0, repeats: true) { [weak self] _ in self?.tick() }
@@ -68,8 +88,8 @@ final class MascotView: NSView {
     }
 
     func stop() {
-        timer?.invalidate()
-        timer = nil
+        isRunning = false
+        updateTimer()
     }
 
     private func tick() {
@@ -127,7 +147,7 @@ final class MascotView: NSView {
 
         // Caminhada: quadro troca a cada `stride` pontos andados; parado = pose neutra.
         let rows: [String]
-        if pauseLeft > 0 {
+        if isStill || pauseLeft > 0 {
             rows = mascot.idle
         } else {
             let cycle = mascot.walkCycle
@@ -163,6 +183,9 @@ final class OverlayController {
         view.mascot = mascot
         window.contentView = view
     }
+
+    var isStill: Bool { view.isStill }
+    func setStill(_ on: Bool) { view.isStill = on }
 
     func setMascot(_ mascot: Mascot) { view.mascot = mascot }
 
