@@ -6,6 +6,26 @@
     <description>LilBuddy updates</description>
     <language>en</language>
     <item>
+      <title>LilBuddy 0.1.1</title>
+      <pubDate>Tue, 22 Dec 2026 22:39:47 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/rafabittt/lilbuddy/releases/tag/v0.1.1</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h2>LilBuddy 0.1.1</h2>
+<ul>
+<li><b>Respects Reduce Motion.</b> If Reduce Motion is on in System Settings, your buddy stays still instead of walking.</li>
+<li><b>Fewer star requests.</b> After "Not Now", the GitHub star question waits 30 days and shows up three times at most.</li>
+</ul>
+<h3>Em português</h3>
+<ul>
+<li><b>Respeita o Reduzir Movimento.</b> Com essa opção ligada nos Ajustes, o bichinho fica parado em vez de andar.</li>
+<li><b>Menos pedidos de estrela.</b> Depois de "Agora não", o pedido espera 30 dias e aparece no máximo três vezes.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/rafabittt/lilbuddy/releases/download/v0.1.1/LilBuddy.dmg" length="1847680" type="application/octet-stream" sparkle:edSignature="Jwe6WDuq5fr6JGxaDgPHWvSRF2PDppxDvxsvopTvlvFqPA28FZ8VtRfHjLm4iPvkE2e1INRzH2tGFVZYpv3xAA=="/>
+    </item>
+    <item>
       <title>LilBuddy 0.1.0</title>
       <pubDate>Fri, 18 Dec 2026 22:54:20 GMT</pubDate>
       <sparkle:version>1</sparkle:version>
