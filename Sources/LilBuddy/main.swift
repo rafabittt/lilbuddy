@@ -30,6 +30,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
 
         let mascot = Mascot.find(Settings.mascotID)
         overlay = OverlayController(debug: debug, mascot: mascot)
+        overlay.setStill(NSWorkspace.shared.accessibilityDisplayShouldReduceMotion)
         setUpStatusItem(mascot: mascot)
         overlay.rebuild()
 
@@ -43,6 +44,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             self?.overlay.rebuild()
         }
         let ws = NSWorkspace.shared.notificationCenter
+        ws.addObserver(forName: NSWorkspace.accessibilityDisplayOptionsDidChangeNotification, object: nil, queue: .main) { [weak self] _ in
+            self?.overlay.setStill(NSWorkspace.shared.accessibilityDisplayShouldReduceMotion)
+        }
         for name in [NSWorkspace.screensDidSleepNotification, NSWorkspace.willSleepNotification] {
             ws.addObserver(forName: name, object: nil, queue: .main) { [weak self] _ in
                 self?.overlay.setSuspended(.screenAsleep, true)
@@ -119,7 +123,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         } else if loadGuard.isHigh {
             statusLine.title = "Em pausa: CPU em \(cpu)% (volta abaixo de \(Int(loadGuard.resumeBelow))%)"
         } else {
-            statusLine.title = "Andando · CPU em \(cpu)%"
+            statusLine.title = "\(overlay.isStill ? "Parado" : "Andando") · CPU em \(cpu)%"
         }
         let current = Settings.mascotID
         for (i, item) in mascotItems.enumerated() {

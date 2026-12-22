@@ -86,6 +86,10 @@ Want to draw a new pet? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 `scripts/release.sh` builds the signed, notarized DMG and updates `appcast.xml` (needs the maintainer's certificate and keys).
 
+## More free apps
+
+Other free, open-source Mac apps by the same author: [rafabittt.github.io](https://rafabittt.github.io/).
+
 ## License
 
 [MIT](LICENSE). Made by [Rafael Bittencourt](https://github.com/rafabittt) · **by rafabittt**.
