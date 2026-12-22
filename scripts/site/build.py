@@ -22,14 +22,15 @@ SITE = "https://rafabittt.github.io/lilbuddy/"
 REPO = "https://github.com/rafabittt/lilbuddy"
 DEV = "https://github.com/rafabittt"
 DOWNLOAD = REPO + "/releases/latest/download/LilBuddy.dmg"
-LASTMOD = "2026-12-18"  # update when the page text changes
+ALL_APPS = "https://rafabittt.github.io/"
+LASTMOD = "2026-12-22"  # update when the page text changes
 ALTS = (f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}"/>'
         f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{SITE}pt/"/>'
         f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}"/>')
 
 VERSION = re.search(r'^VERSION=(\S+)', open(os.path.join(ROOT, "version.env")).read(), re.M).group(1)
 _dmg = os.path.join(ROOT, "dist", VERSION, "LilBuddy.dmg")
-SIZE_MB = os.path.getsize(_dmg) / 1e6 if os.path.exists(_dmg) else None
+SIZE_MB = os.path.getsize(_dmg) / 1e6 if os.path.exists(_dmg) else 1.8  # fallback: LilBuddy.dmg of the latest release
 
 
 # ---------------------------------------------------------------- pets from the app
@@ -132,14 +133,14 @@ EN = dict(
     open_p="Read the code, report a problem or draw a new pet on GitHub. If LilBuddy makes you smile, a star on GitHub helps more people find it.",
     open_cta="Star on GitHub",
     made='Made by <a href="' + DEV + '">Rafael Bittencourt</a>',
-    links=[("GitHub", REPO), ("Releases", REPO + "/releases"), ("Issues", REPO + "/issues"), ("License", REPO + "/blob/main/LICENSE")],
+    links=[("More free apps", ALL_APPS), ("GitHub", REPO), ("Releases", REPO + "/releases"), ("Issues", REPO + "/issues"), ("License", REPO + "/blob/main/LICENSE")],
     skip="Skip to content",
 )
 
 PT = dict(
     lang="pt-BR", path="pt/", other="", other_label="English", other_hreflang="en", og_locale="pt_BR", og_image="og-pt.jpg",
     title="LilBuddy: bichinho em pixel art no notch do MacBook, grátis",
-    desc="App grátis e open source para a barra de menus: um gatinho, robozinho ou sapinho em pixel art anda em volta do notch do MacBook e dá uma pausa quando o Mac está ocupado.",
+    desc="App grátis e open source: um gatinho, robozinho ou sapinho em pixel art anda em volta do notch do MacBook e pausa quando o Mac está ocupado.",
     shot_alt="Um gatinho em pixel art andando pela borda de baixo do notch de um MacBook",
     eyebrow="Grátis e open source · MacBooks com notch · macOS 13 ou superior",
     h1="Um amiguinho <em>mora no seu notch.</em>",
@@ -173,7 +174,7 @@ PT = dict(
     open_p="Leia o código, relate um problema ou desenhe um bichinho novo no GitHub. Se o LilBuddy te fez sorrir, uma estrela no GitHub ajuda mais gente a encontrar o app.",
     open_cta="Dar estrela no GitHub",
     made='Feito por <a href="' + DEV + '">Rafael Bittencourt</a>',
-    links=[("GitHub", REPO), ("Versões", REPO + "/releases"), ("Issues", REPO + "/issues"), ("Licença", REPO + "/blob/main/LICENSE")],
+    links=[("Mais apps grátis", ALL_APPS), ("GitHub", REPO), ("Versões", REPO + "/releases"), ("Issues", REPO + "/issues"), ("Licença", REPO + "/blob/main/LICENSE")],
     skip="Pular para o conteúdo",
 )
 
@@ -395,7 +396,7 @@ h3{font-size:17px;font-weight:600;margin:0 0 6px}
 .open p{color:var(--muted);max-width:620px;margin:0 auto 20px}
 footer{max-width:1080px;margin:0 auto;padding:32px 24px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center}
 footer p{margin:6px 0}
-footer a{color:inherit}
+footer a{display:inline-block;padding:4px 0;color:inherit}
 @media (max-width:600px){
   body{font-size:16px}
   section{padding:56px 0}
