@@ -73,6 +73,10 @@ swift test          # testes
 
 Quer desenhar um bichinho novo? Veja o [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Mais apps grátis
+
+Outros apps de Mac grátis e open source do mesmo autor: [rafabittt.github.io](https://rafabittt.github.io/).
+
 ## Licença
 
 [MIT](LICENSE). Feito por [Rafael Bittencourt](https://github.com/rafabittt) · **by rafabittt**.
