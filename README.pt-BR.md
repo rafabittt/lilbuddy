@@ -7,7 +7,7 @@ App gratuito e de código aberto para a barra de menus dos MacBooks com notch.</
 
 <p align="center">
   <a href="https://github.com/rafabittt/lilbuddy/releases/latest/download/LilBuddy.dmg"><b>Baixar LilBuddy.dmg</b></a> ·
-  <a href="https://rafabittt.github.io/lilbuddy/pt/">Site</a> ·
+  <a href="https://rafabitt.com.br/lilbuddy/pt/">Site</a> ·
   <a href="README.md">English</a>
 </p>
 
@@ -75,7 +75,7 @@ Quer desenhar um bichinho novo? Veja o [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Mais apps grátis
 
-Outros apps de Mac grátis e open source do mesmo autor: [rafabittt.github.io](https://rafabittt.github.io/).
+Outros apps de Mac grátis e open source do mesmo autor: [rafabitt.com.br](https://rafabitt.com.br/).
 
 ## Licença
 
