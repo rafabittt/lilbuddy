@@ -2,7 +2,7 @@
 
 <h1 align="center">LilBuddy</h1>
 
-<p align="center">Um bichinho em pixel art que mora no notch do MacBook e anda pela borda dele.<br>
+<p align="center">Um bichinho em pixel art (um desktop pet) que mora no notch do MacBook e anda pela borda dele.<br>
 App gratuito e de código aberto para a barra de menus dos MacBooks com notch.</p>
 
 <p align="center">
@@ -22,7 +22,7 @@ O LilBuddy coloca um amiguinho em volta do notch, no alto da tela. Ele desce pel
 
 ## Requisitos
 
-- Mac com Apple Silicon. Todo MacBook com notch tem Apple Silicon.
+- Mac com Apple Silicon. Todo MacBook com notch tem: o notch chegou no MacBook Pro de 14 e 16 polegadas em 2021 e no MacBook Air com M2 em 2022.
 - macOS 13 Ventura ou mais novo.
 
 ## Instalar
@@ -38,7 +38,7 @@ O app é assinado com Developer ID e notarizado. Ele procura atualizações sozi
 | Item | O que faz |
 |---|---|
 | Mascote | Escolhe o bichinho: Gatinho, Robozinho ou Sapinho |
-| Pausar quando o Mac estiver sobrecarregado | Esconde o bichinho enquanto a CPU está ocupada (ligado por padrão) |
+| Pausar com a CPU acima de 85% | Esconde o bichinho enquanto a CPU está ocupada (ligado por padrão) |
 | Abrir ao ligar o Mac | Abre o LilBuddy quando você entra na sua conta (ligado por padrão) |
 | Procurar atualizações… | Procura uma versão nova |
 | Sair do LilBuddy | Fecha o app |

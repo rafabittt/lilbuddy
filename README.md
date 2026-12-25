@@ -2,7 +2,7 @@
 
 <h1 align="center">LilBuddy</h1>
 
-<p align="center">A tiny pixel-art pet that lives in your MacBook's notch and walks along its edge.<br>
+<p align="center">A tiny pixel-art desktop pet that lives in your MacBook's notch and walks along its edge.<br>
 A free, open-source menu bar app for MacBooks with a notch.</p>
 
 <p align="center">
@@ -24,7 +24,7 @@ LilBuddy puts a little friend around the notch at the top of your screen. It wal
 
 ## Requirements
 
-- A Mac with Apple Silicon. Every MacBook with a notch has Apple Silicon.
+- A Mac with Apple Silicon. Every MacBook with a notch has it: the notch arrived with the 14-inch and 16-inch MacBook Pro in 2021 and the MacBook Air with M2 in 2022.
 - macOS 13 Ventura or newer.
 
 ## Install
@@ -40,7 +40,7 @@ The app is signed with a Developer ID and notarized. It checks for updates by it
 | Item | What it does |
 |---|---|
 | Mascote | Choose the pet: Gatinho, Robozinho or Sapinho |
-| Pausar quando o Mac estiver sobrecarregado | Hide the pet while the CPU is busy (on by default) |
+| Pausar com a CPU acima de 85% | Hide the pet while the CPU is busy (on by default) |
 | Abrir ao ligar o Mac | Open LilBuddy when you log in (on by default) |
 | Procurar atualizações… | Check for a new version |
 | Sair do LilBuddy | Quit |
