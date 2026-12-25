@@ -7,7 +7,7 @@ A free, open-source menu bar app for MacBooks with a notch.</p>
 
 <p align="center">
   <a href="https://github.com/rafabittt/lilbuddy/releases/latest/download/LilBuddy.dmg"><b>Download LilBuddy.dmg</b></a> ·
-  <a href="https://rafabittt.github.io/lilbuddy/">Website</a> ·
+  <a href="https://rafabitt.com.br/lilbuddy/">Website</a> ·
   <a href="README.pt-BR.md">Português</a>
 </p>
 
@@ -88,7 +88,7 @@ Want to draw a new pet? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## More free apps
 
-Other free, open-source Mac apps by the same author: [rafabittt.github.io](https://rafabittt.github.io/).
+Other free, open-source Mac apps by the same author: [rafabitt.com.br](https://rafabitt.com.br/).
 
 ## License
 
