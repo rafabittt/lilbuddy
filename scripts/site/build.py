@@ -97,12 +97,12 @@ def size_text(lang):
 
 EN = dict(
     lang="en", path="", other="pt/", other_label="Português", other_hreflang="pt-BR", og_locale="en_US", og_image="og.jpg",
-    title="LilBuddy: a pixel pet for your MacBook notch, free Mac app",
-    desc="Free, open-source menu bar app: a tiny pixel-art cat, robot or frog walks around your MacBook's notch and takes a break when your Mac is busy.",
+    title="LilBuddy: a free pixel desktop pet for your MacBook notch",
+    desc="A tiny pixel-art cat, robot or frog that walks around your MacBook's notch. Free, open-source Mac app: no account, no permissions, no tracking.",
     shot_alt="A tiny pixel-art cat walking along the bottom edge of a MacBook notch",
     eyebrow="Free and open source · MacBooks with a notch · macOS 13 or later",
-    h1="A tiny friend <em>lives in your notch.</em>",
-    lead="LilBuddy puts a pixel-art pet around the notch at the top of your MacBook screen. It walks down one side, across the bottom and up the other, takes a short break and walks back.",
+    h1="A tiny pixel pet for your <em>MacBook notch.</em>",
+    lead="LilBuddy is a free desktop pet for MacBooks with a notch. A pixel-art cat, robot or frog walks down one side of the notch, across the bottom and up the other, takes a short break and walks back.",
     cta="Download for Mac", cta2="View on GitHub",
     meta="Version <span data-version>{v}</span>{size} · Apple Silicon · Signed and notarized",
     lang_note="The app's interface is in Brazilian Portuguese for now.",
@@ -116,16 +116,29 @@ EN = dict(
           ("Opens when you log in", "It starts with your Mac by itself. One click in the menu turns it off."),
           ("No permissions", "LilBuddy doesn't ask for any permission. No account, no analytics, no telemetry."),
           ("Updates itself", "It checks for new versions by itself, and you can also choose Procurar atualizações… (Check for Updates) in its menu.")],
-    install_h="Install",
+    install_h="Install LilBuddy on your Mac",
     install=["Download LilBuddy.dmg and open it.", "Drag LilBuddy to the Applications folder.", "Open LilBuddy. Your pet shows up at the notch and its head appears in the menu bar."],
     install_note="LilBuddy is signed with a Developer ID and notarized, so macOS opens it normally.",
+    facts_h="At a glance",
+    facts=[("What it is", "A desktop pet that walks around the MacBook notch"),
+           ("Price", "Free, with no in-app purchases"),
+           ("License", "Open source (MIT)"),
+           ("Works on", "Macs with Apple Silicon, macOS 13 Ventura or later"),
+           ("Permissions", "None"),
+           ("Privacy", "No account, no analytics, no telemetry. It only goes online to check for updates."),
+           ("App language", "Brazilian Portuguese"),
+           ("Where to get it", "A signed and notarized DMG on GitHub")],
     faq_h="Questions",
     faq=[("How do I put a pet on my MacBook's notch?", "Download LilBuddy.dmg, drag LilBuddy to Applications and open it. A pixel-art cat starts walking around the notch right away. To switch to the robot or the frog, click the pet's head in the menu bar and choose Mascote."),
-         ("Which Macs does it work on?", "Macs with Apple Silicon on macOS 13 Ventura or later. It's made for MacBooks with a notch. On a Mac without a notch it draws a virtual notch in the middle of the menu bar, but that hasn't been tested yet."),
+         ("Which Macs does it work on?", "Macs with Apple Silicon on macOS 13 Ventura or later. It's made for MacBooks with a notch, the black cutout at the top of the screen. The notch arrived with the 14-inch and 16-inch MacBook Pro in 2021 and with the MacBook Air with M2 in 2022. The MacBook Air with M1 and the MacBook Neo don't have one."),
+         ("Does it work without a notch?", "It should, but that hasn't been tested yet. On a Mac without a notch, LilBuddy draws its path around a virtual notch in the middle of the menu bar."),
          ("Is it really free?", "Yes. No trial, no subscription, no account. The code is on GitHub under the MIT License."),
-         ("Will it slow down my Mac?", "LilBuddy only redraws the few pixels around the pet. When your Mac gets busy (CPU at 85% or more) it fades the pet out until things calm down."),
+         ("Does it slow down my Mac or drain the battery?", "It's built to do very little: it only redraws the small area around the pet and stops when the display sleeps. When the CPU stays at 85% or more, the pet fades out until things calm down. Long use on battery hasn't been measured yet, so there's no number to give you."),
+         ("Does it cover my menu bar icons?", "The pet stays right at the edge of the notch, so it can pass over an icon that sits next to it. Clicks go straight through the pet, so the icon still works."),
+         ("Is it like a Dynamic Island app for the Mac?", "No. Those apps turn the notch into a place for things like music controls. LilBuddy only puts a pet there."),
+         ("Can I stop the animation?", "Yes. With Reduce Motion turned on in the Mac's accessibility settings, the pet stands still at the notch."),
          ("Does it send anything anywhere?", "No. The only connection is the update check, which reads the list of versions from GitHub."),
-         ("What has been tested?", "On one MacBook Pro with a notch: notch detection, the full walk with all three pets, the pause under heavy CPU load and the login item being registered. Not tested yet: opening after a real restart, a second screen, full-screen apps, Macs without a notch, older macOS versions and long use on battery."),
+         ("What has been tested?", "On one MacBook Pro with a notch: notch detection, the full walk with all three pets, the pause under heavy CPU load and the login item being registered. Not tested yet: opening after a real restart, clicking every menu item, a second screen, full-screen apps, Macs without a notch, older macOS versions and long use on battery."),
          ("Can I draw my own pet?", "Yes. Every pet is a small grid of letters in the code. CONTRIBUTING.md on GitHub explains how to add one."),
          ("Is the app in English?", "Not yet. The menu is in Brazilian Portuguese for now. This site and the README are in English."),
          ("How do I remove it?", "In the menu, turn off Abrir ao ligar o Mac (Open at login), choose Sair do LilBuddy (Quit), then move the app from Applications to the Trash.")],
@@ -139,12 +152,12 @@ EN = dict(
 
 PT = dict(
     lang="pt-BR", path="pt/", other="", other_label="English", other_hreflang="en", og_locale="pt_BR", og_image="og-pt.jpg",
-    title="LilBuddy: bichinho em pixel art no notch do MacBook, grátis",
-    desc="App grátis e open source: um gatinho, robozinho ou sapinho em pixel art anda em volta do notch do MacBook e pausa quando o Mac está ocupado.",
+    title="LilBuddy: bichinho no notch do MacBook, app grátis para Mac",
+    desc="Um gatinho, robozinho ou sapinho em pixel art que anda em volta do notch do MacBook. App grátis e open source, sem conta e sem pedir permissões.",
     shot_alt="Um gatinho em pixel art andando pela borda de baixo do notch de um MacBook",
     eyebrow="Grátis e open source · MacBooks com notch · macOS 13 ou superior",
-    h1="Um amiguinho <em>mora no seu notch.</em>",
-    lead="O LilBuddy coloca um bichinho em pixel art em volta do notch, no alto da tela do MacBook. Ele desce por um lado, cruza por baixo, sobe pelo outro, descansa um pouco e volta.",
+    h1="Um bichinho em pixel art <em>no notch do seu MacBook.</em>",
+    lead="O LilBuddy é um desktop pet grátis para MacBooks com notch: um gatinho, robozinho ou sapinho que desce por um lado do notch, cruza por baixo, sobe pelo outro, descansa um pouco e volta.",
     cta="Baixar para Mac", cta2="Ver no GitHub",
     meta="Versão <span data-version>{v}</span>{size} · Apple Silicon · Assinado e notarizado",
     lang_note="",
@@ -158,16 +171,29 @@ PT = dict(
           ("Abre ao ligar o Mac", "Ele começa junto com o Mac sozinho. Um clique no menu desliga."),
           ("Nenhuma permissão", "O LilBuddy não pede nenhuma permissão. Sem conta, sem estatísticas de uso, sem telemetria."),
           ("Se atualiza sozinho", "Ele procura versões novas sozinho, e você também pode escolher Procurar atualizações… no menu dele.")],
-    install_h="Instalar",
+    install_h="Como instalar o LilBuddy no Mac",
     install=["Baixe o LilBuddy.dmg e abra.", "Arraste o LilBuddy para a pasta Aplicativos.", "Abra o LilBuddy. O bichinho aparece no notch e a cabeça dele aparece na barra de menus."],
     install_note="O LilBuddy é assinado com Developer ID e notarizado, então o macOS abre normalmente.",
+    facts_h="Resumo",
+    facts=[("O que é", "Um desktop pet que anda em volta do notch do MacBook"),
+           ("Preço", "Grátis, sem compras dentro do app"),
+           ("Licença", "Código aberto (MIT)"),
+           ("Funciona em", "Macs com Apple Silicon e macOS 13 Ventura ou superior"),
+           ("Permissões", "Nenhuma"),
+           ("Privacidade", "Sem conta, sem estatísticas de uso, sem telemetria. Só acessa a internet para procurar atualizações."),
+           ("Idioma do app", "Português do Brasil"),
+           ("Onde baixar", "DMG assinado e notarizado, no GitHub")],
     faq_h="Perguntas",
     faq=[("Como colocar um bichinho no notch do MacBook?", "Baixe o LilBuddy.dmg, arraste o LilBuddy para Aplicativos e abra. Um gatinho em pixel art começa a andar em volta do notch na hora. Para trocar pelo robozinho ou pelo sapinho, clique na cabeça do bichinho na barra de menus e escolha Mascote."),
-         ("Em quais Macs funciona?", "Macs com Apple Silicon no macOS 13 Ventura ou superior. Ele foi feito para MacBooks com notch. Num Mac sem notch ele desenha um notch \"virtual\" no meio da barra de menus, mas isso ainda não foi testado."),
+         ("Em quais Macs funciona?", "Macs com Apple Silicon no macOS 13 Ventura ou superior. Ele foi feito para MacBooks com notch, o recorte preto no alto da tela. O notch chegou no MacBook Pro de 14 e 16 polegadas em 2021 e no MacBook Air com M2 em 2022. O MacBook Air com M1 e o MacBook Neo não têm."),
+         ("Funciona sem notch?", "Deve funcionar, mas isso ainda não foi testado. Num Mac sem notch, o LilBuddy anda em volta de um notch \"virtual\" no meio da barra de menus."),
          ("É grátis mesmo?", "Sim. Sem período de teste, sem assinatura, sem conta. O código está no GitHub com licença MIT."),
-         ("Ele deixa o Mac lento?", "O LilBuddy só redesenha os poucos pixels em volta do bichinho. Quando o Mac fica ocupado (CPU em 85% ou mais), o bichinho some até as coisas acalmarem."),
+         ("Ele deixa o Mac lento ou gasta bateria?", "Ele foi feito para trabalhar o mínimo: só redesenha a pequena área em volta do bichinho e para quando a tela dorme. Quando a CPU fica em 85% ou mais, o bichinho some até as coisas acalmarem. O uso longo na bateria ainda não foi medido, então não há um número para dar."),
+         ("Ele cobre os ícones da barra de menus?", "O bichinho fica colado na borda do notch, então pode passar por cima de um ícone que esteja bem ao lado. O clique atravessa o bichinho, e o ícone continua funcionando."),
+         ("É um app do tipo Dynamic Island para Mac?", "Não. Esses apps usam o notch para coisas como controlar música. O LilBuddy só coloca um bichinho lá."),
+         ("Dá para parar a animação?", "Dá. Com a opção Reduzir Movimento ligada nos ajustes de acessibilidade do Mac, o bichinho fica parado no notch."),
          ("Ele envia alguma coisa para algum lugar?", "Não. A única conexão é a procura de atualizações, que lê a lista de versões no GitHub."),
-         ("O que já foi testado?", "Em um MacBook Pro com notch: a detecção do notch, a caminhada completa com os três bichinhos, a pausa com a CPU muito ocupada e o registro para abrir ao ligar. Ainda não testado: abrir depois de reiniciar o Mac de verdade, segunda tela, apps em tela cheia, Macs sem notch, versões mais antigas do macOS e uso longo na bateria."),
+         ("O que já foi testado?", "Em um MacBook Pro com notch: a detecção do notch, a caminhada completa com os três bichinhos, a pausa com a CPU muito ocupada e o registro para abrir ao ligar. Ainda não testado: abrir depois de reiniciar o Mac de verdade, clicar em cada item do menu, segunda tela, apps em tela cheia, Macs sem notch, versões mais antigas do macOS e uso longo na bateria."),
          ("Posso desenhar meu próprio bichinho?", "Pode. Cada bichinho é uma gradezinha de letras no código. O CONTRIBUTING.md no GitHub explica como acrescentar um."),
          ("Como eu removo?", "No menu, desligue Abrir ao ligar o Mac, escolha Sair do LilBuddy e mova o app de Aplicativos para o Lixo.")],
     open_h="Grátis e open source (MIT)",
@@ -206,13 +232,14 @@ def page(t):
     meta = t["meta"].format(v=e(VERSION), size=f' · <span data-size>{size}</span>' if size else ' <span data-size hidden></span>')
     app = {
         "@type": "SoftwareApplication", "name": "LilBuddy",
-        "softwareVersion": VERSION, "operatingSystem": "macOS 13 or later", "applicationCategory": "UtilitiesApplication",
+        "softwareVersion": VERSION, "operatingSystem": "macOS 13 or later", "applicationCategory": "DesktopEnhancementApplication",
         "processorRequirements": "Apple Silicon",
         "isAccessibleForFree": True, "license": "https://opensource.org/licenses/MIT",
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-        "description": t["desc"], "url": canonical, "downloadUrl": DOWNLOAD, "inLanguage": t["lang"],
-        "image": SITE + "assets/icon-512.png", "screenshot": SITE + "assets/mascots.png", "codeRepository": REPO,
-        "author": {"@type": "Person", "name": "Rafael Bittencourt", "alternateName": "rafabittt", "url": DEV},
+        "description": t["desc"], "url": canonical, "downloadUrl": DOWNLOAD,
+        "inLanguage": "pt-BR",  # the language of the app itself, not of the page
+        "image": [SITE + "assets/icon-512.png", SITE + "assets/mascots.png"],
+        "author": {"@type": "Person", "name": "Rafael Bittencourt", "alternateName": "rafabittt", "url": ALL_APPS, "sameAs": [DEV]},
         "featureList": [h for h, _ in t["what"]], "sameAs": [REPO],
     }
     faq_ld = {"@type": "FAQPage", "inLanguage": t["lang"], "mainEntity": [
@@ -224,6 +251,7 @@ def page(t):
     what = "\n".join(f'      <li><h3>{e(h)}</h3><p>{e(p)}</p></li>' for h, p in t["what"])
     install = "\n".join(f"      <li>{e(s)}</li>" for s in t["install"])
     faq = "\n".join(f'      <details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in t["faq"])
+    facts = "\n".join(f'      <div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k, v in t["facts"])
     links = " · ".join(f'<a href="{u}">{e(n)}</a>' for n, u in t["links"])
     lang_note = f'\n    <p class="meta">{e(t["lang_note"])}</p>' if t["lang_note"] else ""
     return f"""<!doctype html>
@@ -263,7 +291,7 @@ def page(t):
 <body>
 <a class="skip" href="#main">{e(t['skip'])}</a>
 <header class="top">
-  <a class="brand" href="{R or './'}"><img src="{R}assets/icon-180.png" alt="" width="28" height="28"> LilBuddy</a>
+  <a class="brand" href="{R or './'}"><img src="{R}assets/favicon.png" alt="" width="28" height="28"> LilBuddy</a>
   <nav><a href="{R}{t['other']}" hreflang="{t['other_hreflang']}" lang="{t['other_hreflang']}">{e(t['other_label'])}</a> <a href="{REPO}">GitHub</a></nav>
 </header>
 <main id="main">
@@ -298,6 +326,13 @@ def page(t):
     </ol>
     <p class="note">{e(t['install_note'])}</p>
     <p class="ctas"><a class="btn primary" href="{DOWNLOAD}" data-dl>{e(t['cta'])}</a></p>
+  </section>
+
+  <section id="facts">
+    <h2>{e(t['facts_h'])}</h2>
+    <dl class="facts">
+{facts}
+    </dl>
   </section>
 
   <section id="faq">
@@ -383,6 +418,10 @@ h3{font-size:17px;font-weight:600;margin:0 0 6px}
 .steps li{counter-increment:s;display:flex;gap:14px;align-items:center}
 .steps li::before{content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:15px;color:var(--on-accent);background:var(--accent)}
 #install .note{margin-bottom:22px}
+.facts{margin:0;max-width:820px}
+.facts div{display:grid;grid-template-columns:200px 1fr;gap:4px 24px;padding:14px 2px;border-bottom:1px solid var(--line)}
+.facts dt{font-weight:600}
+.facts dd{margin:0;color:var(--muted)}
 .faq{max-width:820px}
 .faq details{border-bottom:1px solid var(--line)}
 .faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 2px;min-height:44px}
@@ -406,6 +445,7 @@ footer a{display:inline-block;padding:4px 0;color:inherit}
   .eyebrow{border-radius:14px;font-size:13px}
   .ctas .btn{flex:1 1 100%}
   #install .ctas .btn{flex:0 1 auto}
+  .facts div{grid-template-columns:1fr}
   .features li{padding:52px 18px 18px}.features li::before{top:16px;left:18px}
 }
 """
