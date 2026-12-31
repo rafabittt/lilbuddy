@@ -6,7 +6,7 @@ let package = Package(
     platforms: [.macOS(.v13)],
     dependencies: [
         // Atualização automática dentro do app (fora da App Store).
-        .package(url: "https://github.com/sparkle-project/Sparkle", from: "2.11.0"),
+        .package(url: "https://github.com/sparkle-project/Sparkle", from: "2.11.2"),
     ],
     targets: [
         // Regras sem interface (pausa por CPU, pedido de estrela), com testes.
